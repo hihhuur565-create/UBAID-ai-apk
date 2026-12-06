@@ -1,0 +1,6 @@
+{
+  "name": "Raahbar AI",
+  "description": "Personal AI mobile assistant and smartphone automation controller supporting Roman Urdu, Urdu, and English voice and text commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Raahbar AI</string>
+    <string name="notification_listener_label">Raahbar AI Notification Reader</string>
+    <string name="assistant_subtitle">Personal AI Mobile Controller</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_apps_files">Apps &amp; Files</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_privacy">Privacy</string>
+    <string name="command_hint">Hukum dein (Roman Urdu, Urdu, English)...</string>
+    <string name="voice_tap_hint">Mic dabayein ya command likhein</string>
+    <string name="listening_label">Sun raha hoon...</string>
+    <string name="confirm_action_title">Ijazat Zaroori Hai</string>
+    <string name="confirm_yes">Haan, Chalayein</string>
+    <string name="confirm_no">Radd Karein</string>
+</resources>
